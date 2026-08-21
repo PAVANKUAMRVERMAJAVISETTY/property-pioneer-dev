@@ -1,3 +1,13 @@
+## v0.3.0 — 2026-08-21
+
+### Features
+- feat: complete Phase 1 marketplace audit and query fixes (e99a0b8)
+
+### Migration notes
+- supabase/migrations/20260821120000_add_extended_deposit_and_media_columns.sql
+
+Apply with `supabase db push` before promoting.
+
 ## v0.38.0 — 2026-08-21
 
 ### Features
